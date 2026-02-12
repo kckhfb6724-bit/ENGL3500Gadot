@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://co8buulnpnqkp"]
+
+[ext_resource type="Texture2D" uid="uid://clqsxy2b8j522" path="res://—Pngtree—cute cartoon princess beauty disney_5956651.png" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://bp8pgo314jynd" path="res://—Pngtree—prince fairy tale cartoon characters_6843371.png" id="2_epypp"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="—pngtree—cuteCartoonPrincessBeautyDisney5956651" type="Sprite2D" parent="."]
+position = Vector2(-93.99988, 765)
+scale = Vector2(-0.78806746, 0.8734979)
+texture = ExtResource("1_0e48y")
+
+[node name="—pngtree—princeFairyTaleCartoonCharacters6843371" type="Sprite2D" parent="."]
+position = Vector2(1546, 833)
+scale = Vector2(2.4537501, 2.2549999)
+texture = ExtResource("2_epypp")
